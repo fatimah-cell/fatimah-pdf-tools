@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f8;
+    padding:60px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:40px;
+    margin-top:30px;
+}
+
+header h1{
+    color:#0f7b3a;
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#666;
+}
+
+main{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.3s;
+    animation: muncul 0.8s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.03);
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.card h2{
+    color:#0f7b3a;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#555;
+    margin-bottom:20px;
+    line-height:1.5;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#0f7b3a;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+button:hover{
+    background:#095b2a;
+    transform:translateY(-3px);
+}
+#namaFile{
+    margin-top:15px;
+    color:firebrick;
+    font-size:14px;
+    font:lighter
+}
+#statusFile{
+    color:green;
+    margin-top:8px;
+    font-weight:bold;
+}
+.tagline{
+    margin-top:10px;
+    color:#0f7b3a;
+    font-weight:bold;
+    letter-spacing:2px;
+    font-size:18px;
+}
+footer{
+    margin-top:60px;
+    color:#666;
+    font-size:14px;
+}
+@keyframes muncul{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.logo{
+    font-size:70px;
+    margin-bottom:15px;
+}
+nav{
+    background:white;
+    padding:18px 35px;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-bottom:40px;
+}
+nav h2{
+    color:#0f7b3a;
+}
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+nav a{
+    text-decoration:none;
+    color:#444;
+    font-weight:bold;
+    transition:.3s;
+}
+nav a:hover{
+    color:#0f7b3a;
+}
+#mergeBtn{
+    margin-top:15px;
+    background:cornflowerblue;
+}
+
+#mergeBtn:hover{
+    background:cadetblue;
+}
+#mergeBtn:disabled {
+    background-color: #bdbdbd;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+#halamanAwal,
+#halamanAkhir {
+    width: 80px;
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+}
+#splitBtn {
+    margin-top: 10px;
+    background-color: #bdbdbd;
+}
+
+#splitBtn:hover {
+    background-color: #bdbdbd;
+}
+#targetUkuran {
+    width: 80px;
+    padding: 8px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+}
+#compressBtn {
+    margin-top: 10px;
+    background-color: #bdbdbd;
+}
+
+#compressBtn:hover {
+    background-color: #bdbdbd;
+}
